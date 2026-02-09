@@ -1,0 +1,22 @@
+{
+ "name": "05-countries-project",
+ "version": "1.0.0",
+ "description": "",
+ "type": "commonjs",
+ "scripts": {
+  "start": "parcel index.html",
+  "build": "parcel build index.html"
+ },
+ "keywords": [],
+ "author": "",
+ "license": "ISC",
+ "dependencies": {
+  "react": "^19.2.3",
+  "react-dom": "^19.2.3",
+  "react-router": "^6.30.2",
+  "react-router-dom": "^6.30.2"
+ },
+ "devDependencies": {
+  "parcel": "^2.16.3"
+ }
+}
